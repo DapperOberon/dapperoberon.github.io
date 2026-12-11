@@ -15,7 +15,7 @@ const PROJECTS = [
     id: 'checkpoint',
     title: 'Checkpoint',
     description: 'A simple tool to track and log your progress in games, projects, or any ongoing activities. Create custom checkpoints, add notes, and visualize your journey with an intuitive interface.',
-    link: './checkpoint',
+    link: 'https://checkpoint.camerosmit.workers.dev/',
     linkText: 'Explore Games',
     tags: ['Log', 'Game', 'Interactive', 'Track'],
     image: 'https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&q=85&w=1200',
